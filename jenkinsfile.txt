@@ -7,7 +7,7 @@ environement{
     stages {
         stage('Cloner le dépôt') {
             steps {
-                git url: 'https://github.com/HamdiOmar-lab/test-jenkins-g.git', branch: 'main'
+                git url: 'https://github.com/YasmineFarhat-lab/test-jenkins-g3.git', branch: 'main'
             }
         }
 
